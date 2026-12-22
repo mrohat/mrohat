@@ -1,15 +1,18 @@
-# Merhaba, ben @mrohat 👋
+![Mirzal Tanrıkulu — Football Business, Sports Management, Strategy and Finance](./pitch.svg)
 
-GitHub’daki çalışma alanıma hoş geldin. Burada geliştirdiğim projeleri ve onları yaparken öğrendiklerimi paylaşacağım.
+I study **Business Administration at Çankaya University** in Ankara, Türkiye. I’m interested in how football clubs make financial decisions and what those decisions mean for supporters.
 
-## İlk proje
+I plan to pursue a graduate degree in sports management and build an international career in football.
 
-Şu anda ilk projem için fikirleri değerlendiriyorum. Projeyi yayımladığımda ne işe yaradığını, nasıl çalıştığını ve nasıl deneyebileceğini burada bulabileceksin.
+## Questions I want to explore
 
-[Projelerime göz at →](https://github.com/mrohat?tab=repositories)
+| Research idea | Approach |
+| --- | --- |
+| **What drives revenue growth in the Süper Lig?** | Compare matchday, broadcasting and commercial income across clubs using published financial reports. |
+| **When do lower ticket prices pay off?** | Model how many extra seats a club would need to sell to maintain matchday ticket revenue at different prices. |
+| **How closely does spending track results?** | Compare wage bills with league points over several seasons and identify clubs that consistently outperform their budgets. |
 
----
+[Connect on LinkedIn ↗](https://www.linkedin.com/in/mirzaltanrikulu/)  ·  [Browse my repositories](https://github.com/mrohat?tab=repositories)
 
-![GitHub'a katılım](https://img.shields.io/badge/GitHub%27a_kat%C4%B1l%C4%B1m-Mart_2026-0f766e?style=flat-square)
-![Herkese açık depo sayısı](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmrohat&query=%24.public_repos&label=Herkese%20a%C3%A7%C4%B1k%20depo&color=0f766e&style=flat-square)
-![Takipçi sayısı](https://img.shields.io/github/followers/mrohat?label=Takip%C3%A7i&color=0f766e&style=flat-square)
+![Public repositories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fmrohat&query=%24.public_repos&label=Public%20repos&color=0f766e&style=flat-square)
+![Followers](https://img.shields.io/github/followers/mrohat?label=Followers&color=0f766e&style=flat-square)
