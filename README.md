@@ -4,6 +4,10 @@ I study **Business Administration at Çankaya University** in Ankara, Türkiye. 
 
 I plan to pursue a graduate degree in sports management and build an international career in football.
 
+## Featured project
+
+**[Football Finance Dashboard](https://mrohat.github.io/football-finance-dashboard/)** · Compare revenue growth across ten European football clubs from 2023/24 to 2024/25. [Source code and methodology](https://github.com/mrohat/football-finance-dashboard)
+
 ## Questions I want to explore
 
 | Research idea | Approach |
