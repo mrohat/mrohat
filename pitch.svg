@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 250" width="1000" height="250">
+<title>Mirzal Tanrıkulu | Football Business and Finance</title>
+<defs><linearGradient id="bg"><stop stop-color="#08172b"/><stop offset="1" stop-color="#064e48"/></linearGradient></defs>
+<rect width="1000" height="250" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke="#74e2be" stroke-width="2" opacity=".45" transform="translate(655 23)">
+<rect width="312" height="204"/><path d="M156 0V204M0 42H50V162H0M312 42H262V162H312M0 75H18V129H0M312 75H294V129H312"/>
+<circle cx="156" cy="102" r="29"/></g>
+<path d="M680 182L754 135L811 150L862 90L934 69" fill="none" stroke="#c3fa78" stroke-width="4"/>
+<g fill="#c3fa78" stroke="#094641" stroke-width="3"><circle cx="680" cy="182" r="7"/><circle cx="754" cy="135" r="7"/><circle cx="811" cy="150" r="7"/><circle cx="862" cy="90" r="7"/><circle cx="934" cy="69" r="7"/></g>
+<g font-family="Arial, sans-serif" x="44"><text x="44" y="66" fill="#c3fa78" font-size="17" letter-spacing="4">FOOTBALL BUSINESS</text>
+<text x="42" y="139" fill="white" font-weight="bold" font-size="59">Mirzal Tanrıkulu</text>
+<text x="45" y="190" fill="#bde6df" font-size="24">Sports Management · Strategy · Finance</text></g></svg>
